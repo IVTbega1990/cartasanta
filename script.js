@@ -126,7 +126,7 @@ regalos.forEach(function (regalo, indice) {
     const tiendas = document.createElement("div");
     tiendas.className = "tiendas-regalo";
 
-    (regalo.enlaces || []).forEach(function (enlace) {
+(regalo.enlaces || []).forEach(function (enlace) {
 
         const boton = document.createElement("a");
 
