@@ -66,7 +66,7 @@ for (let i = 0; i < cantidadCopos; i++) {
 
 const catalogo = document.getElementById("catalogo-regalos");
 
-regalos.forEach(function (regalo, indice) {
+(regalo.enlaces || []).forEach(function (enlace) {
 
     const tarjeta = document.createElement("article");
     tarjeta.className = "regalo";
